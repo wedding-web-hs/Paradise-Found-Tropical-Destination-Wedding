@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="To Forever — Couple raising champagne coupes at sunset overlooking Guanacaste Bay">
+  <defs>
+    <linearGradient id="skyT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#196A6D"/>
+      <stop offset="38%" stop-color="#1F9D9B"/>
+      <stop offset="72%" stop-color="#E8A36D"/>
+      <stop offset="100%" stop-color="#EF8E79"/>
+    </linearGradient>
+    <radialGradient id="haloT" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#FFE9C2" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#EF8E79" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EF8E79" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="terrace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4B892"/>
+      <stop offset="100%" stop-color="#8A6E4E"/>
+    </linearGradient>
+    <filter id="grainT">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.2 0 0 0 0 0.15 0 0 0 0 0.1 0 0 0 0.055 0"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="720" fill="url(#skyT)"/>
+  <ellipse cx="400" cy="445" rx="310" ry="260" fill="url(#haloT)"/>
+  <circle cx="400" cy="455" r="56" fill="#FFF4D8" opacity="0.92"/>
+
+  <!-- Calm bay waters below terrace -->
+  <rect x="0" y="510" width="800" height="230" fill="#1F9D9B" opacity="0.88"/>
+  <path d="M0 545 Q400 530 800 548 L800 740 L0 740 Z" fill="#167B7B" opacity="0.65"/>
+  <g fill="#FFE1B6" opacity="0.58">
+    <ellipse cx="400" cy="532" rx="82" ry="4"/>
+    <ellipse cx="400" cy="554" rx="64" ry="3.5"/>
+    <ellipse cx="400" cy="580" rx="92" ry="4"/>
+    <ellipse cx="400" cy="610" rx="52" ry="3"/>
+  </g>
+
+  <!-- Stone Cliffside Terrace Balustrade -->
+  <rect x="0" y="720" width="800" height="280" fill="url(#terrace)"/>
+  <rect x="0" y="700" width="800" height="24" fill="#EBD7B5"/>
+
+  <!-- Couple Toasting Champagne Coupes -->
+  <g transform="translate(220, 320)">
+    <!-- Groom (right) -->
+    <circle cx="242" cy="76" r="34" fill="#2A4237"/>
+    <path d="M192 124 Q242 108 292 124 L310 385 L182 385 Z" fill="#E4D1B3"/>
+    <path d="M225 124 L242 225 L260 124 Z" fill="#FAF4E8"/>
+    <!-- Groom arm raising glass -->
+    <path d="M202 152 L162 210 L176 220 L215 168 Z" fill="#E4D1B3"/>
+
+    <!-- Bride (left) -->
+    <circle cx="112" cy="96" r="31" fill="#2B3E35"/>
+    <path d="M84 96 Q102 68 134 84 Q140 126 112 138 Q86 130 84 96 Z" fill="#2B3E35"/>
+    <path d="M72 142 Q112 128 152 142 L166 385 L56 385 Z" fill="#FAF3E6"/>
+    <!-- Soft coral silk sash highlight -->
+    <path d="M74 142 Q98 240 62 385" fill="none" stroke="#EF8E79" stroke-width="4" opacity="0.45"/>
+    <!-- Bride arm raising glass -->
+    <path d="M144 162 L182 210 L172 222 L134 176 Z" fill="#E5B99B"/>
+
+    <!-- Clinking Crystal Champagne Coupes -->
+    <g stroke="#FFF8EB" stroke-width="2.5" fill="rgba(255,244,218,0.45)">
+      <path d="M148 188 L178 188 Q174 205 163 206 Q152 205 148 188 Z"/>
+      <line x1="163" y1="206" x2="163" y2="230"/>
+      <path d="M174 184 L204 184 Q200 201 189 202 Q178 201 174 184 Z"/>
+      <line x1="189" y1="202" x2="189" y2="226"/>
+    </g>
+    <!-- Sparkle at clink -->
+    <circle cx="176" cy="182" r="10" fill="#FFF7DF" opacity="0.8"/>
+  </g>
+
+  <!-- Overhead Palm Canopy & Candlelight Bokeh -->
+  <g fill="#234536" opacity="0.9">
+    <path d="M-20 20 Q160 55 280 175 Q140 120 -20 98 Z"/>
+    <path d="M820 30 Q660 65 555 185 Q690 125 820 105 Z"/>
+  </g>
+  <g fill="#FFE2AE" opacity="0.45">
+    <circle cx="115" cy="645" r="14" filter="url(#haloT)"/>
+    <circle cx="675" cy="660" r="18"/>
+    <circle cx="715" cy="625" r="10"/>
+  </g>
+
+  <rect width="800" height="1000" filter="url(#grainT)"/>
+</svg>

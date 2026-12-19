@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 625" role="img" aria-label="Playa Conchal Cove — Aerial twilight view of turquoise crescent bay and palm jungle">
+  <defs>
+    <linearGradient id="oceanA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F5C60"/>
+      <stop offset="48%" stop-color="#1F9D9B"/>
+      <stop offset="85%" stop-color="#69CCC3"/>
+      <stop offset="100%" stop-color="#A8E2DA"/>
+    </linearGradient>
+    <linearGradient id="sandA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4E4C8"/>
+      <stop offset="65%" stop-color="#EBD7B5"/>
+      <stop offset="100%" stop-color="#D1B286"/>
+    </linearGradient>
+    <radialGradient id="sunsetReflect" cx="25%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#F8BA88" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#EF8E79" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#EF8E79" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grainA">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.2 0 0 0 0 0.2 0 0 0 0 0.15 0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <!-- Deep to Shallow Turquoise Bay -->
+  <rect width="1000" height="625" fill="url(#oceanA)"/>
+  <rect width="1000" height="625" fill="url(#sunsetReflect)"/>
+
+  <!-- Gentle Aerial Ocean Swells -->
+  <g stroke="#FAF4E6" stroke-opacity="0.35" fill="none" stroke-width="3">
+    <path d="M-20 180 Q180 220 350 150 T690 210"/>
+    <path d="M40 290 Q240 340 430 270 T760 320" stroke-opacity="0.45"/>
+    <path d="M90 420 Q300 470 520 400 T820 445" stroke-opacity="0.58"/>
+  </g>
+
+  <!-- Crescent Sandy Beach -->
+  <path d="M510 0 C430 140, 480 340, 650 470 C760 555, 890 595, 1000 605 L1000 0 Z" fill="url(#sandA)"/>
+  <!-- Shoreline Seafoam Arc -->
+  <path d="M512 0 C432 142, 482 342, 652 472 C762 557, 892 597, 1000 607" fill="none" stroke="#FFF9EE" stroke-width="10" opacity="0.82"/>
+  <path d="M482 0 C402 150, 456 355, 628 492 C740 580, 875 612, 1000 622" fill="none" stroke="#FFF9EE" stroke-width="4" opacity="0.48"/>
+
+  <!-- Emerald Palm Canopy Bordering the Cove -->
+  <path d="M585 0 C530 135, 565 310, 725 435 C825 512, 920 548, 1000 562 L1000 0 Z" fill="#315C48"/>
+  <!-- Lighter palm crown clusters -->
+  <g fill="#457A5F" opacity="0.72">
+    <circle cx="645" cy="95" r="56"/>
+    <circle cx="615" cy="215" r="64"/>
+    <circle cx="695" cy="305" r="72"/>
+    <circle cx="790" cy="405" r="68"/>
+    <circle cx="885" cy="468" r="62"/>
+  </g>
+
+  <!-- Whitewashed Sanctuary Pavilion Roof Nestled Among Palms -->
+  <g transform="translate(725, 225) rotate(-18)">
+    <rect x="-42" y="-26" width="84" height="52" rx="6" fill="#FBF4E6" stroke="#D5B68C" stroke-width="3"/>
+    <rect x="-26" y="-14" width="52" height="28" rx="4" fill="#E8A36D" opacity="0.35"/>
+  </g>
+
+  <rect width="1000" height="625" filter="url(#grainA)"/>
+</svg>

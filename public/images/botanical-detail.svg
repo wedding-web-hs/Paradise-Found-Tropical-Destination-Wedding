@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Tactile Keepsakes — Luxury beige stationery flat lay with coral plumeria and brass wax seal">
+  <defs>
+    <linearGradient id="travertine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EBDA"/>
+      <stop offset="55%" stop-color="#EBD7B5"/>
+      <stop offset="100%" stop-color="#D9BF96"/>
+    </linearGradient>
+    <linearGradient id="cardPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDF9F1"/>
+      <stop offset="100%" stop-color="#F3E5CE"/>
+    </linearGradient>
+    <filter id="dropSoft" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="8" dy="14" stdDeviation="12" flood-color="#58422C" flood-opacity="0.18"/>
+    </filter>
+    <filter id="grainF">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.22 0 0 0 0 0.16 0 0 0 0 0.1 0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#travertine)"/>
+
+  <!-- Sunlit Palm Leaf Shadow Across Travertine -->
+  <g fill="#315C48" opacity="0.14" transform="rotate(-24 180 120)">
+    <ellipse cx="140" cy="140" rx="180" ry="32"/>
+    <ellipse cx="160" cy="215" rx="190" ry="26"/>
+    <ellipse cx="120" cy="285" rx="165" ry="24"/>
+  </g>
+
+  <!-- Deckle-edge Invitation Card -->
+  <g transform="translate(400, 400) rotate(-6)" filter="url(#dropSoft)">
+    <rect x="-190" y="-250" width="380" height="500" rx="4" fill="url(#cardPaper)"/>
+    <rect x="-166" y="-226" width="332" height="452" fill="none" stroke="#C89B62" stroke-width="1.5"/>
+    <!-- Minimalist Palm Crest -->
+    <g stroke="#315C48" stroke-width="1.8" fill="none" transform="translate(0, -110)">
+      <path d="M0 15 Q-28 -25 -50 -48"/>
+      <path d="M0 15 Q-14 -32 -22 -64"/>
+      <path d="M0 15 L0 -70"/>
+      <path d="M0 15 Q14 -32 22 -64"/>
+      <path d="M0 15 Q28 -25 50 -48"/>
+    </g>
+    <line x1="-70" y1="15" x2="70" y2="15" stroke="#EF8E79" stroke-width="2"/>
+    <line x1="-45" y1="45" x2="45" y2="45" stroke="#315C48" stroke-width="1" opacity="0.5"/>
+    <line x1="-60" y1="70" x2="60" y2="70" stroke="#315C48" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- Sunset Silk Ribbon Sweeping Corner -->
+  <path d="M120 620 C240 560, 420 645, 680 540" fill="none" stroke="#E8A36D" stroke-width="24" stroke-linecap="round" opacity="0.82"/>
+
+  <!-- Coral Wax Seal -->
+  <g transform="translate(510, 560)" filter="url(#dropSoft)">
+    <circle cx="0" cy="0" r="46" fill="#EF8E79"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#D56C56" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="32" fill="#E67E68"/>
+  </g>
+
+  <!-- Sculpted Coral & Cream Plumeria Blooms -->
+  <g transform="translate(215, 225)" filter="url(#dropSoft)">
+    <g fill="#EF8E79">
+      <ellipse cx="0" cy="-34" rx="20" ry="34"/>
+      <ellipse cx="32" cy="-10" rx="20" ry="34" transform="rotate(72 32 -10)"/>
+      <ellipse cx="20" cy="28" rx="20" ry="34" transform="rotate(144 20 28)"/>
+      <ellipse cx="-20" cy="28" rx="20" ry="34" transform="rotate(216 -20 28)"/>
+      <ellipse cx="-32" cy="-10" rx="20" ry="34" transform="rotate(288 -32 -10)"/>
+    </g>
+    <circle cx="0" cy="0" r="14" fill="#E8A36D"/>
+  </g>
+
+  <!-- Sea Glass Crystal Accent (#1F9D9B) -->
+  <path d="M615 215 Q655 190 670 235 Q645 275 600 250 Z" fill="#1F9D9B" opacity="0.85" filter="url(#dropSoft)"/>
+  <path d="M645 280 Q672 268 678 296 Q656 315 636 296 Z" fill="#4BC1BC" opacity="0.78" filter="url(#dropSoft)"/>
+
+  <rect width="800" height="800" filter="url(#grainF)"/>
+</svg>

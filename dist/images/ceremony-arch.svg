@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 625" role="img" aria-label="Where We Say I Do — Tropical wedding ceremony arch overlooking turquoise waves">
+  <defs>
+    <linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F9D9B"/>
+      <stop offset="45%" stop-color="#76BDB3"/>
+      <stop offset="78%" stop-color="#E8A36D"/>
+      <stop offset="100%" stop-color="#EF8E79"/>
+    </linearGradient>
+    <linearGradient id="seaC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#147374"/>
+      <stop offset="55%" stop-color="#1F9D9B"/>
+      <stop offset="100%" stop-color="#76CFC7"/>
+    </linearGradient>
+    <linearGradient id="beachC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EBD7B5"/>
+      <stop offset="100%" stop-color="#DEC196"/>
+    </linearGradient>
+    <radialGradient id="sunC" cx="50%" cy="46%" r="32%">
+      <stop offset="0%" stop-color="#FFF7E2"/>
+      <stop offset="40%" stop-color="#F6B882" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#EF8E79" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grainC">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25 0 0 0 0 0.2 0 0 0 0 0.14 0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="310" fill="url(#skyC)"/>
+  <ellipse cx="500" cy="270" rx="280" ry="150" fill="url(#sunC)"/>
+  <circle cx="500" cy="276" r="38" fill="#FFF3D8" opacity="0.94"/>
+
+  <rect x="0" y="302" width="1000" height="125" fill="url(#seaC)"/>
+  <!-- Sun sparkle path -->
+  <g fill="#FFE8C7" opacity="0.72">
+    <ellipse cx="500" cy="314" rx="52" ry="3"/>
+    <ellipse cx="500" cy="330" rx="68" ry="3.5"/>
+    <ellipse cx="500" cy="348" rx="46" ry="3"/>
+    <ellipse cx="500" cy="368" rx="76" ry="3.5"/>
+    <ellipse cx="500" cy="390" rx="55" ry="3"/>
+  </g>
+  <path d="M0 416 Q250 400 500 418 T1000 412" fill="none" stroke="#FFF9EF" stroke-width="4" opacity="0.82"/>
+
+  <!-- White-shell sandy beach & ceremonial aisle -->
+  <path d="M0 414 Q260 400 500 416 T1000 410 L1000 625 L0 625 Z" fill="url(#beachC)"/>
+  <!-- Woven rattan aisle runner -->
+  <polygon points="445,425 555,425 655,625 345,625" fill="#F8EEDC" opacity="0.75"/>
+  <line x1="445" y1="425" x2="345" y2="625" stroke="#D5B58A" stroke-width="2"/>
+  <line x1="555" y1="425" x2="655" y2="625" stroke="#D5B58A" stroke-width="2"/>
+
+  <!-- Curved wooden ceremony seating rows -->
+  <g fill="#B9966E" opacity="0.88">
+    <rect x="275" y="472" width="110" height="14" rx="5" transform="rotate(-4 330 479)"/>
+    <rect x="240" y="512" width="130" height="16" rx="5" transform="rotate(-4 305 520)"/>
+    <rect x="195" y="558" width="150" height="18" rx="6" transform="rotate(-4 270 567)"/>
+    <rect x="615" y="472" width="110" height="14" rx="5" transform="rotate(4 670 479)"/>
+    <rect x="630" y="512" width="130" height="16" rx="5" transform="rotate(4 695 520)"/>
+    <rect x="655" y="558" width="150" height="18" rx="6" transform="rotate(4 730 567)"/>
+  </g>
+
+  <!-- Driftwood Ceremony Arch with Coral Hibiscus & Palm Fronds -->
+  <path d="M368 435 C364 255, 425 182, 500 182 C575 182, 636 255, 632 435" fill="none" stroke="#8E6C4B" stroke-width="14" stroke-linecap="round"/>
+  <!-- Palm & Monstera foliage clusters -->
+  <g fill="#315C48">
+    <path d="M342 355 Q310 295 365 248 Q385 300 375 365 Z"/>
+    <path d="M375 238 Q365 162 435 152 Q430 205 395 252 Z"/>
+    <path d="M625 245 Q645 170 578 156 Q585 208 610 258 Z"/>
+    <path d="M652 365 Q685 298 632 252 Q615 304 624 368 Z"/>
+    <path d="M445 172 Q500 132 558 174 Q500 194 445 172 Z" fill="#467A60"/>
+  </g>
+  <!-- Coral & Ivory Tropical Blossoms on Arch -->
+  <g>
+    <circle cx="378" cy="285" r="24" fill="#EF8E79"/>
+    <circle cx="395" cy="260" r="18" fill="#FAF0E1"/>
+    <circle cx="422" cy="215" r="26" fill="#EF8E79"/>
+    <circle cx="458" cy="188" r="20" fill="#E8A36D"/>
+    <circle cx="496" cy="176" r="24" fill="#FAF0E1"/>
+    <circle cx="540" cy="188" r="22" fill="#EF8E79"/>
+    <circle cx="622" cy="285" r="25" fill="#EF8E79"/>
+    <circle cx="608" cy="252" r="19" fill="#E8A36D"/>
+    <circle cx="634" cy="318" r="18" fill="#FAF0E1"/>
+  </g>
+
+  <!-- Scattered coral petals along aisle -->
+  <g fill="#EF8E79" opacity="0.82">
+    <ellipse cx="458" cy="458" rx="7" ry="4" transform="rotate(20 458 458)"/>
+    <ellipse cx="536" cy="474" rx="8" ry="4" transform="rotate(-15 536 474)"/>
+    <ellipse cx="430" cy="522" rx="7" ry="4" transform="rotate(35 430 522)"/>
+    <ellipse cx="572" cy="555" rx="8" ry="4" transform="rotate(-25 572 555)"/>
+    <ellipse cx="408" cy="585" rx="7" ry="4" transform="rotate(10 408 585)"/>
+  </g>
+
+  <rect width="1000" height="625" filter="url(#grainC)"/>
+</svg>

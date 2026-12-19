@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 625" role="img" aria-label="Under the Palapa — Candlelit oceanfront reception under palms and woven lanterns">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#194B4F"/>
+      <stop offset="48%" stop-color="#1F9D9B"/>
+      <stop offset="82%" stop-color="#E8A36D"/>
+      <stop offset="100%" stop-color="#EF8E79"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2CC" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#E8A36D" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#E8A36D" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grainR">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.2 0 0 0 0 0.14 0 0 0 0 0.08 0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="360" fill="url(#duskSky)"/>
+  <!-- Evening turquoise water -->
+  <rect x="0" y="340" width="1000" height="125" fill="#176C6E"/>
+  <ellipse cx="500" cy="360" rx="180" ry="6" fill="#F2B17E" opacity="0.55"/>
+
+  <!-- Sand & Deck Reception Floor -->
+  <rect x="0" y="455" width="1000" height="170" fill="#D5B991"/>
+
+  <!-- Timber Palapa Pillars & Overhead Palm Canopy -->
+  <rect x="92" y="80" width="22" height="420" fill="#5A422D"/>
+  <rect x="886" y="80" width="22" height="420" fill="#5A422D"/>
+  <path d="M0 0 L1000 0 L1000 135 Q500 85 0 135 Z" fill="#234435"/>
+
+  <!-- Hanging Woven Rattan Pendant Lanterns -->
+  <g>
+    <line x1="250" y1="85" x2="250" y2="175" stroke="#5A422D" stroke-width="2"/>
+    <circle cx="250" cy="205" r="78" fill="url(#lanternGlow)"/>
+    <ellipse cx="250" cy="205" rx="34" ry="42" fill="#E8A36D" opacity="0.88" stroke="#FFF2D2" stroke-width="2"/>
+
+    <line x1="500" y1="70" x2="500" y2="155" stroke="#5A422D" stroke-width="2"/>
+    <circle cx="500" cy="188" r="95" fill="url(#lanternGlow)"/>
+    <ellipse cx="500" cy="188" rx="40" ry="48" fill="#F2B880" opacity="0.92" stroke="#FFF5DA" stroke-width="2"/>
+
+    <line x1="750" y1="85" x2="750" y2="175" stroke="#5A422D" stroke-width="2"/>
+    <circle cx="750" cy="205" r="78" fill="url(#lanternGlow)"/>
+    <ellipse cx="750" cy="205" rx="34" ry="42" fill="#E8A36D" opacity="0.88" stroke="#FFF2D2" stroke-width="2"/>
+  </g>
+
+  <!-- Long Banquet Table Draped in Sandy Beige Linen -->
+  <polygon points="240,425 760,425 880,625 120,625" fill="#F6EBD8"/>
+  <polygon points="240,425 760,425 775,452 225,452" fill="#EBD7B5"/>
+  <!-- Table Runner & Tropical Floral Centerpieces -->
+  <polygon points="462,425 538,425 588,625 412,625" fill="#315C48" opacity="0.22"/>
+
+  <!-- Taper Candles & Amber Glass Glow -->
+  <g>
+    <circle cx="500" cy="465" r="55" fill="url(#lanternGlow)"/>
+    <rect x="495" y="452" width="10" height="40" fill="#FFF7EB"/>
+    <ellipse cx="500" cy="446" rx="5" ry="9" fill="#FFD37E"/>
+
+    <circle cx="480" cy="528" r="65" fill="url(#lanternGlow)"/>
+    <rect x="474" y="510" width="12" height="50" fill="#FFF7EB"/>
+    <ellipse cx="480" cy="503" rx="6" ry="11" fill="#FFD37E"/>
+
+    <circle cx="525" cy="560" r="65" fill="url(#lanternGlow)"/>
+    <rect x="519" y="544" width="12" height="48" fill="#FFF7EB"/>
+    <ellipse cx="525" cy="537" rx="6" ry="11" fill="#FFD37E"/>
+  </g>
+
+  <!-- Coral & Sunset Florals Down the Table -->
+  <g>
+    <circle cx="500" cy="495" r="18" fill="#EF8E79"/>
+    <circle cx="482" cy="505" r="14" fill="#E8A36D"/>
+    <circle cx="516" cy="508" r="13" fill="#FAF0E1"/>
+    <circle cx="500" cy="588" r="22" fill="#EF8E79"/>
+    <circle cx="474" cy="596" r="15" fill="#315C48"/>
+    <circle cx="526" cy="598" r="16" fill="#E8A36D"/>
+  </g>
+
+  <rect width="1000" height="625" filter="url(#grainR)"/>
+</svg>
